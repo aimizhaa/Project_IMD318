@@ -1,0 +1,32 @@
+.welcome-table 
+{
+    width: 85%;
+    margin: 20px auto;
+    border: 4px solid #56352D;
+    background-color: #eef2ea;
+}
+
+.welcome-table td 
+{
+    padding: 20px;
+    background-color: #eef2ea;
+}
+
+table, td, th 
+{
+    border: 1px solid #543B35;
+    border-collapse: collapse;
+}
+
+td 
+{
+    text-align: center;
+    background-color: #f2f5ec; 
+}
+
+th
+{
+    background-color: #DBC8B6; 
+}
+
+th, td 
